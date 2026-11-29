@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Cover sementara Mobile Legends">
-  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1e6fd9"/><stop offset="100%" stop-color="#0b2545"/></linearGradient></defs>
-  <rect width="640" height="360" fill="url(#bg)"/>
-  <circle cx="540" cy="80" r="110" fill="#ffffff" opacity="0.08"/>
-  <text x="40" y="170" fill="#ffffff" font-family="Arial, sans-serif" font-size="38" font-weight="700">MOBILE LEGENDS</text>
-  <text x="42" y="215" fill="#cfe2ff" font-family="Arial, sans-serif" font-size="20">MOBILE - MOBA</text>
-  <text x="42" y="320" fill="#ffffff" opacity="0.7" font-family="Arial, sans-serif" font-size="14">Cover sementara</text>
-</svg>

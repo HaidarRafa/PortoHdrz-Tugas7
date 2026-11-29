@@ -19,7 +19,7 @@ export const initialGames = [
     platform: 'PC',
     genre: 'FPS',
     description: 'FPS taktis dari Riot Games yang memadukan akurasi tembak-menembak dengan kemampuan agen yang unik.',
-    image: '/games/valorant.svg',
+    image: '/games/valorant.png',
     favorite: false,
   },
   {
@@ -28,7 +28,7 @@ export const initialGames = [
     platform: 'PC',
     genre: 'MOBA',
     description: 'MOBA legendaris dengan pilihan hero yang luas dan pertandingan lima lawan lima yang penuh strategi.',
-    image: '/games/dota-2.svg',
+    image: '/games/dota-2.png',
     favorite: false,
   },
   {
@@ -37,7 +37,7 @@ export const initialGames = [
     platform: 'PC',
     genre: 'Sandbox',
     description: 'Game sandbox yang membebaskan pemain untuk membangun, bertahan hidup, dan menjelajahi dunia blok.',
-    image: '/games/minecraft.svg',
+    image: '/games/minecraft.png',
     favorite: false,
   },
   {
@@ -46,7 +46,7 @@ export const initialGames = [
     platform: 'PC',
     genre: 'Simulasi',
     description: 'Simulasi pertanian yang menenangkan, lengkap dengan beternak, memancing, dan membangun hubungan warga desa.',
-    image: '/games/stardew-valley.svg',
+    image: '/games/stardew-valley.jpg',
     favorite: false,
   },
   {
@@ -55,7 +55,7 @@ export const initialGames = [
     platform: 'PC',
     genre: 'RPG',
     description: 'RPG epik tentang Geralt dari Rivia yang menjelajahi dunia terbuka penuh pilihan moral dan cerita mendalam.',
-    image: '/games/the-witcher-3.svg',
+    image: '/games/the-witcher-3.jpg',
     favorite: false,
   },
   {
@@ -64,7 +64,7 @@ export const initialGames = [
     platform: 'Mobile',
     genre: 'MOBA',
     description: 'MOBA mobile populer yang dimainkan lima lawan lima dengan pertandingan cepat dan banyak hero pilihan.',
-    image: '/games/mobile-legends.svg',
+    image: '/games/mobile-legends.png',
     favorite: false,
   },
   {
@@ -73,7 +73,7 @@ export const initialGames = [
     platform: 'Mobile',
     genre: 'Battle Royale',
     description: 'Battle royale mobile dengan pertandingan singkat di mana pemain bertahan hidup hingga menjadi yang terakhir.',
-    image: '/games/free-fire.svg',
+    image: '/games/free-fire.png',
     favorite: false,
   },
   {
@@ -82,7 +82,7 @@ export const initialGames = [
     platform: 'Mobile',
     genre: 'Strategi',
     description: 'Game strategi membangun desa, melatih pasukan, dan menyerang basis pemain lain bersama klansman.',
-    image: '/games/clash-of-clans.svg',
+    image: '/games/clash-of-clans.jpg',
     favorite: false,
   },
   {
@@ -91,7 +91,7 @@ export const initialGames = [
     platform: 'Mobile',
     genre: 'Puzzle',
     description: 'Puzzle cocok-cocokan permen yang menyenangkan dengan ratusan level dan tantangan yang semakin sulit.',
-    image: '/games/candy-crush.svg',
+    image: '/games/candy-crush.jpg',
     favorite: false,
   },
   {
@@ -100,7 +100,7 @@ export const initialGames = [
     platform: 'Mobile',
     genre: 'AR',
     description: 'Game augmented reality yang mengajak pemain berjalan di dunia nyata untuk menangkap dan melatih Pokemon.',
-    image: '/games/pokemon-go.svg',
+    image: '/games/pokemon-go.jpg',
     favorite: false,
   },
 ]
