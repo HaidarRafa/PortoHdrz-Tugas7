@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Cover sementara Clash of Clans">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#d6a23c"/><stop offset="100%" stop-color="#6b4523"/></linearGradient></defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <g fill="#ffffff" opacity="0.14"><rect x="480" y="190" width="50" height="110"/><rect x="540" y="150" width="50" height="150"/><rect x="600" y="210" width="40" height="90"/></g>
+  <text x="40" y="170" fill="#ffffff" font-family="Arial, sans-serif" font-size="40" font-weight="700">CLASH OF CLANS</text>
+  <text x="42" y="215" fill="#fff0d1" font-family="Arial, sans-serif" font-size="20">MOBILE - STRATEGI</text>
+  <text x="42" y="320" fill="#ffffff" opacity="0.75" font-family="Arial, sans-serif" font-size="14">Cover sementara</text>
+</svg>
