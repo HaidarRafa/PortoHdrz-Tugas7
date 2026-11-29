@@ -71,26 +71,9 @@ textarea:focus-visible {
 .header-inner {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   gap: 1rem;
   flex-wrap: wrap;
-}
-
-.brand-name,
-.brand-meta,
-.header-stats {
-  margin: 0;
-}
-
-.brand-name {
-  font-size: 1.05rem;
-  font-weight: 700;
-}
-
-.brand-meta,
-.header-stats {
-  color: #c9d9d7;
-  font-size: 0.85rem;
 }
 
 .site-header nav {
@@ -144,19 +127,6 @@ textarea:focus-visible {
   margin: 0.35rem 0;
   max-width: 720px;
   line-height: 1.6;
-}
-
-.eyebrow {
-  margin: 0 0 0.5rem;
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #c9d9d7;
-}
-
-.identity {
-  font-weight: 700;
-  margin-top: 1rem;
 }
 
 .controls,

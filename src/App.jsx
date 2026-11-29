@@ -60,7 +60,6 @@ export default function App() {
   }), [games])
 
   const selectedGame = games.find((game) => game.id === selectedId) ?? null
-  const favoriteCount = games.filter((game) => game.favorite).length
   const hasFilter = query !== '' || platform !== 'Semua' || genre !== 'Semua'
 
   function addGame(newGame) {
@@ -106,23 +105,12 @@ export default function App() {
 
   return (
     <>
-      <Header
-        name={studentName}
-        nim={studentNim}
-        total={games.length}
-        favoriteCount={favoriteCount}
-        onAddClick={toggleForm}
-      />
+      <Header onAddClick={toggleForm} />
 
       <main className="container">
         <section className="intro" id="tentang">
-          <p className="eyebrow">Pengembangan Aplikasi Web - Tugas 7</p>
           <h1>Katalog Game PC dan Mobile</h1>
-          <p>
-            Kumpulan game favorit dengan informasi platform, genre, dan deskripsi singkat.
-            Data disusun menggunakan komponen React yang dapat digunakan kembali.
-          </p>
-          <p className="identity">Oleh {studentName} - NIM {studentNim}</p>
+          <p>Katalog game PC dan Mobile lengkap dengan genre dan deskripsi singkat.</p>
         </section>
 
         <section className="controls" id="katalog" aria-label="Kontrol katalog">
