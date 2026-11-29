@@ -284,3 +284,141 @@ a {
   padding: 1.25rem;
   color: var(--muted);
 }
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.game-form,
+.detail-panel {
+  background-color: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.form-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.form-heading h3 {
+  margin: 0;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.field-full {
+  grid-column: 1 / -1;
+}
+
+.field textarea {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.6rem 0.7rem;
+  color: var(--primary);
+  resize: vertical;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #9aa9a7;
+}
+
+.text-button {
+  border: none;
+  background: transparent;
+  color: var(--danger);
+  text-decoration: underline;
+}
+
+.game-form .primary-button {
+  margin-top: 1rem;
+}
+
+.detail-panel {
+  position: relative;
+  border-color: #9fbcb9;
+}
+
+.detail-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  border: none;
+  background-color: var(--primary-light);
+  color: var(--primary);
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.detail-content {
+  display: grid;
+  grid-template-columns: minmax(220px, 320px) 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.detail-image {
+  border-radius: 10px;
+  aspect-ratio: 16 / 9;
+}
+
+.detail-content h3 {
+  margin: 0 0 0.6rem;
+}
+
+.detail-label {
+  margin: 0 0 0.4rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.detail-description {
+  line-height: 1.6;
+  margin: 0.9rem 0 1.1rem;
+}
+
+.small-button.active {
+  background-color: #f6e2a8;
+  border-color: #d8bd72;
+  color: #6b5410;
+}
+
+.empty-state .secondary-button {
+  margin-top: 0.85rem;
+}
+
+@media (max-width: 640px) {
+  .detail-content {
+    grid-template-columns: 1fr;
+  }
+
+  .game-grid {
+    grid-template-columns: 1fr;
+  }
+}

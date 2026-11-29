@@ -24,8 +24,8 @@ export default function GameList({ title, games, onDelete, onToggleFavorite, onS
         </div>
       ) : (
         <EmptyState
-          title={`Belum ada game ${title}`}
-          message="Data akan muncul di sini setelah game ditambahkan."
+          title={`Belum ada game ${title} yang cocok`}
+          message="Coba kata kunci atau filter lain, atau tambahkan game baru."
           onReset={onReset}
         />
       )}
