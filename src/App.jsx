@@ -6,6 +6,7 @@ import GameForm from './components/GameForm'
 import GameList from './components/GameList'
 import Header from './components/Header'
 import PlatformFilter from './components/PlatformFilter'
+import ReactInfo from './components/ReactInfo'
 import SearchBar from './components/SearchBar'
 import { genres, initialGames, platforms } from './data/games'
 
@@ -184,6 +185,8 @@ export default function App() {
           </>
         )}
       </main>
+
+      <ReactInfo />
 
       <Footer name={studentName} nim={studentNim} />
     </>
