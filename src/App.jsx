@@ -58,6 +58,7 @@ export default function App() {
     total: games.length,
     PC: games.filter((game) => game.platform === 'PC').length,
     Mobile: games.filter((game) => game.platform === 'Mobile').length,
+    favorite: games.filter((game) => game.favorite).length,
   }), [games])
 
   const selectedGame = games.find((game) => game.id === selectedId) ?? null
@@ -108,13 +109,55 @@ export default function App() {
     <>
       <Header onAddClick={toggleForm} />
 
-      <main className="container">
-        <section className="intro" id="tentang">
-          <h1>Katalog Game PC dan Mobile</h1>
-          <p>Katalog game PC dan Mobile lengkap dengan genre dan deskripsi singkat.</p>
+      <main className="container page-main" id="konten" tabIndex={-1}>
+        <section className="intro" id="tentang" aria-labelledby="judul-katalog">
+          <div className="intro-copy">
+            <p className="eyebrow">Tugas 7 · Katalog</p>
+            <h1 id="judul-katalog">
+              <span className="intro-title-line">Katalog Game</span>
+              <em className="intro-title-line">PC dan Mobile</em>
+            </h1>
+            <p className="intro-lead">
+              Katalog game PC dan Mobile lengkap dengan genre dan deskripsi singkat.
+              Cari, saring, tandai favorit, dan tambahkan koleksimu sendiri.
+            </p>
+            <div className="intro-actions">
+              <a className="primary-button" href="#katalog">Jelajahi katalog</a>
+              <a className="secondary-button" href="#implementasi-react">Catatan React</a>
+            </div>
+          </div>
+
+          <dl className="intro-stats" aria-label="Ringkasan katalog">
+            <div>
+              <dt>Total game</dt>
+              <dd>{String(counts.total).padStart(2, '0')}</dd>
+            </div>
+            <div>
+              <dt>PC</dt>
+              <dd>{String(counts.PC).padStart(2, '0')}</dd>
+            </div>
+            <div>
+              <dt>Mobile</dt>
+              <dd>{String(counts.Mobile).padStart(2, '0')}</dd>
+            </div>
+            <div>
+              <dt>Favorit</dt>
+              <dd>{String(counts.favorite).padStart(2, '0')}</dd>
+            </div>
+          </dl>
         </section>
 
-        <section className="controls" id="katalog" aria-label="Kontrol katalog">
+        <section className="controls" id="katalog" aria-labelledby="judul-kontrol">
+          <div className="controls-head">
+            <div>
+              <p className="eyebrow">Jelajahi katalog</p>
+              <h2 id="judul-kontrol">Filter dan cari game</h2>
+            </div>
+            <p className="controls-note" aria-live="polite">
+              {filteredGames.length} dari {games.length} game
+            </p>
+          </div>
+
           <PlatformFilter
             value={platform}
             onChange={setPlatform}
@@ -184,9 +227,9 @@ export default function App() {
             />
           </>
         )}
-      </main>
 
-      <ReactInfo />
+        <ReactInfo />
+      </main>
 
       <Footer name={studentName} nim={studentNim} />
     </>

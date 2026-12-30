@@ -28,9 +28,12 @@ export default function GameForm({ genres, platforms, onSubmit, onCancel }) {
   }
 
   return (
-    <form className="game-form" onSubmit={handleSubmit}>
+    <form className="game-form" onSubmit={handleSubmit} aria-labelledby="judul-form-game">
       <div className="form-heading">
-        <h3>Tambah game baru</h3>
+        <div>
+          <p className="eyebrow">Formulir baru</p>
+          <h3 id="judul-form-game">Tambah game baru</h3>
+        </div>
         <button type="button" className="text-button" onClick={onCancel}>Batal</button>
       </div>
       <div className="form-grid">

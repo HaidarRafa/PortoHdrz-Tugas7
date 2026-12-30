@@ -3,11 +3,83 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f1e8" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101513" />
     <meta name="description" content="Katalog game PC dan Mobile buatan Haidar Rafa Radinka." />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Katalog Game</title>
+    <title>Katalog Game PC dan Mobile</title>
+    <script>
+      (() => {
+        const STORAGE_KEY = 'theme'
+        const COOKIE_KEY = 'theme'
+        const SHARED_DOMAIN = 'hirafa.web.id'
+
+        const isTheme = (value) => value === 'light' || value === 'dark'
+
+        const readCookie = () => {
+          try {
+            const prefix = `${COOKIE_KEY}=`
+            const item = document.cookie.split('; ').find((row) => row.startsWith(prefix))
+            if (item === undefined) return null
+            const value = decodeURIComponent(item.slice(prefix.length))
+            return isTheme(value) ? value : null
+          } catch {
+            return null
+          }
+        }
+
+        const readLocal = () => {
+          try {
+            const value = localStorage.getItem(STORAGE_KEY)
+            return isTheme(value) ? value : null
+          } catch {
+            return null
+          }
+        }
+
+        const writeLocal = (theme) => {
+          try {
+            localStorage.setItem(STORAGE_KEY, theme)
+          } catch {
+            return
+          }
+        }
+
+        const writeCookie = (theme) => {
+          try {
+            const host = window.location.hostname
+            const domain =
+              host === SHARED_DOMAIN || host.endsWith(`.${SHARED_DOMAIN}`)
+                ? `; Domain=.${SHARED_DOMAIN}`
+                : ''
+            const secure = window.location.protocol === 'https:' ? '; Secure' : ''
+
+            document.cookie = `${COOKIE_KEY}=${theme}; Path=/; Max-Age=31536000; SameSite=Lax${domain}${secure}`
+          } catch {
+            return
+          }
+        }
+
+        const cookieTheme = readCookie()
+        const localTheme = readLocal()
+        const storedTheme = cookieTheme ?? localTheme
+
+        if (storedTheme !== null) {
+          if (cookieTheme === null) writeCookie(storedTheme)
+          if (localTheme !== storedTheme) writeLocal(storedTheme)
+        }
+
+        const theme =
+          storedTheme ??
+          (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+
+        document.documentElement.dataset.theme = theme
+      })()
+    </script>
   </head>
   <body>
+    <a class="skip-link" href="#konten">Lewati ke konten utama</a>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

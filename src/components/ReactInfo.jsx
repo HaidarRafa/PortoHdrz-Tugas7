@@ -24,7 +24,15 @@ const topics = [
 export default function ReactInfo() {
   return (
     <section className="react-info" id="implementasi-react" aria-labelledby="judul-react-info">
-      <h2 id="judul-react-info">Implementasi React</h2>
+      <div className="react-info-head">
+        <div>
+          <p className="eyebrow">Catatan belajar</p>
+          <h2 id="judul-react-info">Implementasi React</h2>
+        </div>
+        <p className="react-info-lead">
+          Empat konsep utama yang dipakai untuk membangun katalog interaktif ini.
+        </p>
+      </div>
       <div className="react-info-list">
         {topics.map((topic) => (
           <details key={topic.title}>

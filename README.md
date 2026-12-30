@@ -22,7 +22,7 @@ Event submit formulir, input pencarian, dan klik tombol dihubungkan ke `addGame`
 
 ## Bukti Tampilan Aplikasi
 
-![Navbar](docs/screenshots/image.png)
-![PC Game](docs/screenshots/image-1.png)
-![MObile Game](docs/screenshots/image-2.png)
-![Penjelasan React](docs/screenshots/image-3.png)
+![Header dan hero katalog](docs/screenshots/image.png)
+![Daftar game PC](docs/screenshots/image-1.png)
+![Daftar game Mobile](docs/screenshots/image-2.png)
+![Penjelasan implementasi React](docs/screenshots/image-3.png)
